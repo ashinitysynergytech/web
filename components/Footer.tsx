@@ -8,7 +8,7 @@ const links = [
   { label: "About", href: "/about-us" },
   { label: "Partnerships", href: "/partnerships" },
   { label: "Programs", href: "/programs" },
-  { label: "Ideas", href: "/news-and-events" },
+  { label: "News & Events", href: "/news-and-events" },
 ];
 
 export default function Footer() {

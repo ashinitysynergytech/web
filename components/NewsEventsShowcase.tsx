@@ -106,7 +106,7 @@ export default function NewsEventsShowcase({
         <div className="news-heading">
           <div>
             <p className="eyebrow">News & events</p>
-            <h2>What we have been building, sharing, and shaping.</h2>
+            <h2>{compact ? "From the Ashinity journal." : "What we have been building, sharing, and shaping."}</h2>
           </div>
           {compact && (
             <Link href="/news-and-events" className="text-link">

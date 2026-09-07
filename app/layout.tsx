@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import "./globals.css";
+import "./home-redesign.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ashinity.com"),

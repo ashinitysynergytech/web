@@ -12,7 +12,7 @@ const navigation = [
   { name: "About", href: "/about-us" },
   { name: "Partnerships", href: "/partnerships" },
   { name: "Programs", href: "/programs" },
-  { name: "Ideas", href: "/news-and-events" },
+  { name: "News & Events", href: "/news-and-events" },
 ];
 
 export default function Header() {
